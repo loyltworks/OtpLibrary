@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <com.loyltworks.mylibrary.OtpPinView
+        android:layout_width="wrap_content"
+        app:otpLength="6"
+        app:boxWidth="45dp"
+        app:textColor="@color/black"
+        app:boxHeight="45dp"
+        app:boxSpacing="8dp"
+        app:textSize="16dp"
+        app:boxBackground="@drawable/otp_box_normal"
+        app:boxBackgroundSelected="@drawable/otp_box_normal"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
