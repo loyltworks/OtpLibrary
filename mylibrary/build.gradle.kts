@@ -32,7 +32,7 @@ android {
                     from(components["release"])
                     groupId = "com.github.loyltworks"
                     artifactId = "LwsOtpLibrary"
-                    version = "1.0.1"
+                    version = "1.0.2"
                 }
             }
         }
