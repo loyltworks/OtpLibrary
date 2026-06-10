@@ -160,6 +160,10 @@ class OtpPinView @JvmOverloads constructor(
         }
     }
 
+    fun addTextChangedListener(textWatcher: TextWatcher) {
+        hiddenEditText.addTextChangedListener(textWatcher)
+    }
+
     /* ---------- UI update ---------- */
 
     private fun updateOtpUI(value: String) {
